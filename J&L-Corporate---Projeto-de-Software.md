@@ -1,5 +1,5 @@
 # João Olivetti e Lucas Pereira  
-##### TIA:31909825``` ```TIA:31911943
+##### TIA:31909825```        ```TIA:31911943
 ***
 João tem 20 anos, desde sempre foi apaixonado por tecnologia. Desde que ele começou a se desenvolver 
 como pessoa sempre dedicou grande parte de seu tempo para entender um pouco mais sobre a mesma. 
