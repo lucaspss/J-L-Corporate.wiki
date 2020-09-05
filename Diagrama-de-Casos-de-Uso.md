@@ -1,6 +1,6 @@
 
 ### Atores:
-* Cliente: Se registrar e Realizar compras
+* Cliente: Se registra e Realiza compras
 * Vendedor: Cadastra o produto 
 * Transportadora: Envia o produto
 
