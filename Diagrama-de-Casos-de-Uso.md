@@ -1,7 +1,7 @@
 
 ### Atores:
-* Cliente: Se registra e Realiza compras
+* Cliente: Se registra no site e Realiza compras
 * Vendedor: Cadastra o produto 
 * Transportadora: Envia o produto
 
-![](https://github.com/lucaspss/J-L-Corporate/blob/master/Diagrama%20em%20branco.png)
+![](https://github.com/lucaspss/J-L-Corporate/blob/master/DiagramaDeCasosDeUsos.png)
