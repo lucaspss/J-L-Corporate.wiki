@@ -1,1 +1,1 @@
-Welcome to the J-L-Corporate wiki!
+A JL Corporate é uma empresa multinacional de tecnologia brasileira com sede em São Paulo. A companhia se concentra no e-commerce, pensando sempre no melhor ao cliente.
